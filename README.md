@@ -99,9 +99,7 @@ controlefit/
 │   ├── editar.php
 │   └── excluir.php
 │
-└── relatorio/
-    ├── index.php       ← Pré-visualização com filtros
-    └── gerar_pdf.php   ← Geração do PDF via Dompdf
+
 ```
 
 ---
@@ -114,8 +112,7 @@ controlefit/
 | Professores   | ✅     | ✅    | ✅     | ✅      | –             |
 | Planos        | ✅     | ✅    | ✅     | ✅      | –             |
 | Treinos       | ✅     | ✅    | ✅     | ✅      | –             |
-| Pagamentos    | ✅     | ✅    | ✅     | ✅      | Nome/Status/Data |
-| Relatório PDF | ✅     | –     | –      | –      | Aluno/Status/Período |
+
 
 ---
 
